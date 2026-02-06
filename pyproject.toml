@@ -1,0 +1,11 @@
+[project]
+name = "fastapi-postgresql"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.128.2",
+    "psycopg[binary,pool]>=3.3.2",
+    "requests>=2.32.5",
+]
